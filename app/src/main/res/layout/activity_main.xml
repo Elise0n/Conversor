@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <RadioGroup
+        android:id="@+id/rgOpciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbPesosADolares"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Pesos a Dólares"/>
+
+        <RadioButton
+            android:id="@+id/rbDolaresAPesos"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dólares a Pesos"/>
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/etPesos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Pesos"
+        android:inputType="numberDecimal"/>
+
+    <EditText
+        android:id="@+id/etDolares"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Dólares"
+        android:inputType="numberDecimal"/>
+
+    <Button
+        android:id="@+id/btConvertir"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Convertir"/>
+
+    <TextView
+        android:id="@+id/tvResultado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Resultado:"
+        android:textSize="18sp"
+        android:paddingTop="10dp"/>
+</LinearLayout>
